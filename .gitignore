@@ -1,0 +1,9 @@
+.venv/
+.idea/
+
+dataset/
+output/
+runs/
+test/
+
+yolo26s.pt
